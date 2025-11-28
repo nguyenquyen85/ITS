@@ -1,0 +1,15 @@
+streamlit>=1.28.0
+opencv-python>=4.8.0
+pillow>=9.0.0
+numpy>=1.21.0
+torch>=1.13.0
+torchvision>=0.14.0
+pycocotools>=2.0.6
+fvcore>=0.1.5
+iopath>=0.1.9
+pyyaml>=6.0
+cloudpickle>=3.0.0
+omegaconf>=2.0.0
+hydra-core>=1.0.0
+matplotlib>=3.5.0
+
